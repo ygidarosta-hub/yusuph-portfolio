@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Yusuph Gidarosta | Educational Technology Portfolio</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Segoe UI',sans-serif;
+    background:#f4f6f9;
+    color:#333;
+    line-height:1.6;
+}
+
+/* NAVIGATION */
+
+nav{
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:#002b5c;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:600;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#90caf9;
+}
+
+/* HERO */
+
+.hero{
+    background:linear-gradient(135deg,#002b5c,#0056b3);
+    color:white;
+    text-align:center;
+    padding:100px 20px;
+}
+
+.profile-pic{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid white;
+    box-shadow:0 5px 20px rgba(0,0,0,.2);
+}
+
+.hero h1{
+    margin-top:20px;
+    font-size:3rem;
+}
+
+.typing{
+    font-size:1.2rem;
+    margin-top:10px;
+    min-height:30px;
+}
+
+.btn{
+    display:inline-block;
+    margin:10px;
+    padding:14px 30px;
+    background:white;
+    color:#002b5c;
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+/* SECTIONS */
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+    padding:70px 0;
+}
+
+.section-title{
+    text-align:center;
+    color:#002b5c;
+    margin-bottom:40px;
+    font-size:2rem;
+}
+
+/* CARDS */
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+/* SKILLS */
+
+.skill{
+    margin-bottom:20px;
+}
+
+.skill-name{
+    margin-bottom:5px;
+    font-weight:bold;
+}
+
+.bar{
+    background:#ddd;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.progress{
+    height:12px;
+    width:0;
+    background:#0056b3;
+    border-radius:20px;
+    transition:2s;
+}
+
+/* CONTACT */
+
+.contact{
+    text-align:center;
+}
+
+.contact p{
+    margin-bottom:10px;
+}
+
+/* FOOTER */
+
+footer{
+    background:#002b5c;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+/* BACK TO TOP */
+
+#topBtn{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    width:50px;
+    height:50px;
+    border:none;
+    border-radius:50%;
+    background:#0056b3;
+    color:white;
+    cursor:pointer;
+    display:none;
+    font-size:18px;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:2rem;
+}
+
+.profile-pic{
+    width:140px;
+    height:140px;
+}
+
+nav a{
+    display:inline-block;
+    margin:5px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+      
+
+    <img src="profile.jpg" alt="Yusuph Gidarosta" class="profile-pic">
+
+    <h1>Yusuph Gidarosta</h1>
+
+    <div class="typing" id="typing"></div>
+
+    <a href="#projects" class="btn">View Projects</a>
+
+   <a href="cv.pdf" class="btn">Download CV</a>
+
+</section>
+
+<section class="container" id="about">
+
+    <h2 class="section-title">About Me</h2>
+
+    <div class="card">
+
+        <p>
+            I am passionate about Educational Technology,
+            Instructional Design, Canvas LMS, H5P Interactive Content,
+            Multimedia Learning, and Digital Learning Innovation.
+        </p>
+
+        <br>
+
+        <p>
+            My goal is to create engaging, learner-centered,
+            and effective online learning experiences that
+            improve learner performance and knowledge retention.
+        </p>
+
+    </div>
+
+</section>
+
+<section class="container" id="skills">
+
+    <h2 class="section-title">Skills</h2>
+
+    <div class="card">
+
+        <div class="skill">
+            <div class="skill-name">Instructional Design (90%)</div>
+            <div class="bar">
+                <div class="progress" data-width="90%"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <div class="skill-name">Canvas LMS (85%)</div>
+            <div class="bar">
+                <div class="progress" data-width="85%"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <div class="skill-name">H5P Interactive Content (80%)</div>
+            <div class="bar">
+                <div class="progress" data-width="80%"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <div class="skill-name">HTML & CSS (70%)</div>
+            <div class="bar">
+                <div class="progress" data-width="70%"></div>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="container" id="projects">
+
+    <h2 class="section-title">Projects</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Canvas LMS Course Design</h3>
+            <p>
+                Developed a professional online course using Canvas LMS,
+                modules, assessments, and learner engagement strategies.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>H5P Interactive Activities</h3>
+            <p>
+                Designed interactive videos, quizzes,
+                drag-and-drop activities, and presentations.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Chemical Bonding Simulation</h3>
+            <p>
+                Built interactive chemistry simulations for
+                secondary school science education.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Educational Multimedia Projects</h3>
+            <p>
+                Created educational videos, graphics,
+                animations, and multimedia resources.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="container contact" id="contact">
+
+    <h2 class="section-title">Contact</h2>
+
+    <div class="card">
+
+        <p><strong>Email:</strong> ygidarosta@gmail.com</p>
+
+        <p><strong>Phone:</strong> +255 759 392779</p>
+
+        <p><strong>GitHub:</strong> github.com/yourusername</p>
+
+        <p><strong>LinkedIn:</strong> linkedin.com/in/yourprofile</p>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <p>
+        © 2026 Yusuph Gidarosta.
+        All Rights Reserved.
+    </p>
+
+</footer>
+
+<button id="topBtn">↑</button>
+
+<script>
+
+/* Typing Effect */
+
+const words = [
+    "Educational Technology Student",
+    "Instructional Designer",
+    "LMS Developer",
+    "Digital Learning Innovator"
+];
+
+let wordIndex = 0;
+let charIndex = 0;
+let deleting = false;
+
+function typeEffect(){
+
+    const typing = document.getElementById("typing");
+    const current = words[wordIndex];
+
+    if(!deleting){
+        typing.textContent = current.substring(0,charIndex++);
+    }else{
+        typing.textContent = current.substring(0,charIndex--);
+    }
+
+    if(charIndex === current.length + 1){
+        deleting = true;
+        setTimeout(typeEffect,1000);
+        return;
+    }
+
+    if(charIndex === 0 && deleting){
+        deleting = false;
+        wordIndex = (wordIndex + 1) % words.length;
+    }
+
+    setTimeout(typeEffect,deleting ? 50 : 100);
+}
+
+typeEffect();
+
+/* Animated Skills */
+
+document.querySelectorAll(".progress").forEach(bar=>{
+    bar.style.width = bar.dataset.width;
+});
+
+/* Back To Top */
+
+const topBtn = document.getElementById("topBtn");
+
+window.addEventListener("scroll",()=>{
+
+    if(document.documentElement.scrollTop > 300){
+        topBtn.style.display="block";
+    }else{
+        topBtn.style.display="none";
+    }
+
+});
+
+topBtn.addEventListener("click",()=>{
+
+    window.scrollTo({
+        top:0,
+        behavior:"smooth"
+    });
+
+});
+
+</script>
+
+</body>
+</html>
